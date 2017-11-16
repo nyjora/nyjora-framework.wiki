@@ -42,22 +42,22 @@ package main中需要声明一个`*sync.WaitGroup`， 用作多服务器/客户�
 
 # Client
 ## API  
-func NewTcpClient(opt ClientOption, d ClientDelegate) *TcpClient  
+`func NewTcpClient(opt ClientOption, d ClientDelegate) *TcpClient`  
 创建一个client  
 参数：  
 opt：客户端启动配置  
 d：客户端上层封装  
 
-func (tc *TcpClient) Run(wg *sync.WaitGroup)  
+`func (tc *TcpClient) Run(wg *sync.WaitGroup)`  
 启动一个客户端（自动重连）  
 
-func (tc *TcpClient) SendProto(id uint32, fromType uint32, fromId uint32, toType uint32, toId uint32, data []byte)  
+`func (tc *TcpClient) SendProto(id uint32, fromType uint32, fromId uint32, toType uint32, toId uint32, data []byte)`  
 发送消息  
 
-func (tc *TcpClient) IsValid() bool  
+`func (tc *TcpClient) IsValid() bool`  
 客户端是否已连接  
 
-func (tc *TcpClient) Stop(wg *sync.WaitGroup)  
+`func (tc *TcpClient) Stop(wg *sync.WaitGroup)`  
 关闭客户端  
 
 ## example的Client说明创建客户端的流程  
