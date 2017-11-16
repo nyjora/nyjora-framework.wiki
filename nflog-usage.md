@@ -16,13 +16,14 @@ Debug日志输出
 
 `func Fatal(format string, v ...interface{})` 
 Fatal日志输出  
+
 # Format example  
-`[Info][gbus]2017/11/16 11:29:03 Info log test.`
-`[Error][gbus]2017/11/16 11:29:03 Err log test.`
-Info和Err日志输出，前缀为级别+模块名+时间  
-`[Debug][gbus]2017/11/16 11:29:03 logger.go:32: Debug log test.`
-`[Fatal][gbus]2017/11/16 11:29:03 logger.go:36: Fatal log test.`
-Debug和Fatal日志输出，前缀为级别+模块名+时间+文件行号  
+`[Info][gbus]2017/11/16 11:29:03 Info log test.`  
+`[Error][gbus]2017/11/16 11:29:03 Err log test.`  
+Info和Err日志输出，前缀为级别+模块名+时间    
+`[Debug][gbus]2017/11/16 11:29:03 logger.go:32: Debug log test.`  
+`[Fatal][gbus]2017/11/16 11:29:03 logger.go:36: Fatal log test.`  
+Debug和Fatal日志输出，前缀为级别+模块名+时间+文件行号    
 
 # About Fatal
 Fatal日志输出后，会调用os.Exit(1)
