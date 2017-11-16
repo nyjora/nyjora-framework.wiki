@@ -41,7 +41,6 @@ package main中需要声明一个*sync.WaitGroup， 用作多服务器/客户端
 
 # Client
 ## API
-## 创建一个client
-## 启动client服务
-## 停止client服务
-## example的client说明
+## example的Client说明创建服务器的流程
+
+# main函数的注意事项
