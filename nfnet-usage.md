@@ -24,14 +24,14 @@ wg为服务器运行控制waitGroup
 关闭某条连接  
 
 ## example的Server说明创建服务器的流程
-1 创建delegate
+1 创建delegate  
 以`example/gbus`为例  
-首先创建一个类，作为TcpServer的代理类（delegate）,例子中为`example/service/busserver.go`的BusServerDelegate，继承自TcpServer
+首先创建一个类，作为TcpServer的代理类（delegate）,例子中为`example/service/busserver.go`的BusServerDelegate，继承自TcpServer  
 此类需要实现OnAddSession和OnDelSession两个接口  
-在文件中添加var BusServer *BusServerDelegate 此变量即为全局的delegate对象
-添加InitBusServer函数， 初始化delegate和TcpServer
+在文件中添加var BusServer *BusServerDelegate 此变量即为全局的delegate对象  
+添加InitBusServer函数， 初始化delegate和TcpServer  
 
-2 main
+2 main  
 package main中需要声明一个*sync.WaitGroup， 用作多服务器/客户端代理的调度队列
 初始化*sync.WaitGroup  
 调用InitBusServer函数初始化服务器  
