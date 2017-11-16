@@ -61,20 +61,20 @@ func (tc *TcpClient) Stop(wg *sync.WaitGroup)
 关闭客户端  
 
 ## example的Client说明创建客户端的流程  
-1 创建delegate
+1 创建delegate  
 以`example/gbus`为例  
-首先创建一个类， 作为TcpClient的代理类（delegate），   
-例子中为`example/service/dbclient.go`的DBClientDelegate，继承自TcpClient  
-此类需要实现OnAddSession和OnDelSession的接口  
-在文件中添加var DBClient *DBClientDelegate， 此变量为全局的delegate对象  
-添加InitDBClient函数， 初始化delegate和TcpClient
+首先创建一个类， 作为TcpClient的代理类（delegate），     
+例子中为`example/service/dbclient.go`的DBClientDelegate，继承自TcpClient    
+此类需要实现OnAddSession和OnDelSession的接口    
+在文件中添加var DBClient *DBClientDelegate， 此变量为全局的delegate对象    
+添加InitDBClient函数， 初始化delegate和TcpClient  
 
 2 main  
-package main中需要声明一个`*sync.WaitGroup`， 用作多服务器/客户端代理的调度队列
-初始化`*sync.WaitGroup ` 
-调用`InitDBClient`函数初始化客户端  
-启动一个协程来运行`Run`函数，参数传入`*sync.WaitGroup`  
-关闭时调用`Stop`函数，参数传入`*sync.WaitGroup`    
+package main中需要声明一个`*sync.WaitGroup`， 用作多服务器/客户端代理的调度队列    
+初始化`*sync.WaitGroup `    
+调用`InitDBClient`函数初始化客户端      
+启动一个协程来运行`Run`函数，参数传入`*sync.WaitGroup`      
+关闭时调用`Stop`函数，参数传入`*sync.WaitGroup`        
 
-# TODO
+# TODO  
 服务器的delegate类之后会自动生成
