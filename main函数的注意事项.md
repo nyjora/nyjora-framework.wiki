@@ -1,5 +1,5 @@
 # log
-main函数需要首先初始化log模块， 之后的模块均会使用到log模块
+main函数需要首先初始化log模块， 之后的模块均会使用到log模块  
 `nflog.Init(os.Stdout, os.Stdout, os.Stdout, os.Stdout, "gbus")`  
 
 # conf
