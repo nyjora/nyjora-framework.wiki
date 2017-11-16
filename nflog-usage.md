@@ -1,3 +1,3 @@
 # API
-# format example
-# Fatal
+# Format example
+# About Fatal
