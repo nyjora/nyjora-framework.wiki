@@ -1,6 +1,6 @@
 # log
 main函数需要首先初始化log模块， 之后的模块均会使用到log模块  
-`nflog.Init(os.Stdout, os.Stdout, os.Stdout, os.Stdout, "gbus")`  
+如：`nflog.Init(os.Stdout, os.Stdout, os.Stdout, os.Stdout, "gbus")`  
 
 # conf
 log初始化完成之后，需要初始化conf， 保证之后的模块能使用配置数据
